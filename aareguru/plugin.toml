@@ -1,0 +1,87 @@
+id = "jon4hz/aareguru"
+name = "Aare Guru"
+version = "0.1.0"
+plugin_api = 42 # panel height fitted to its content
+author = "jon4hz"
+license = "GPL-3.0-or-later"
+icon = "ripple"
+description = "Water temperature and flow of the Aare from aare.guru in your bar."
+tags = ["bar", "panel", "indicator"]
+dependencies = ["xdg-open"]
+
+[[setting]]
+key = "city"
+type = "select"
+label_key = "settings.city.label"
+description_key = "settings.city.description"
+default = "bern"
+options = [
+  { value = "bern", label_key = "settings.city.options.bern" },
+  { value = "thun", label_key = "settings.city.options.thun" },
+  { value = "brienz", label_key = "settings.city.options.brienz" },
+  { value = "interlaken", label_key = "settings.city.options.interlaken" },
+  { value = "hagneck", label_key = "settings.city.options.hagneck" },
+  { value = "biel", label_key = "settings.city.options.biel" },
+  { value = "aarau", label_key = "settings.city.options.aarau" },
+  { value = "olten", label_key = "settings.city.options.olten" },
+  { value = "brugg", label_key = "settings.city.options.brugg" },
+  { value = "untersiggenthal", label_key = "settings.city.options.untersiggenthal" },
+  { value = "koblenz", label_key = "settings.city.options.koblenz" },
+  { value = "rekingen", label_key = "settings.city.options.rekingen" },
+  { value = "rheinfelden", label_key = "settings.city.options.rheinfelden" },
+]
+
+[[setting]]
+key = "update_interval"
+type = "int"
+label_key = "settings.update_interval.label"
+description_key = "settings.update_interval.description"
+default = 15
+min = 1
+max = 300
+
+[[setting]]
+key = "show_temperature_section"
+type = "bool"
+label_key = "settings.show_temperature_section.label"
+description_key = "settings.show_temperature_section.description"
+default = true
+
+[[setting]]
+key = "show_flow_section"
+type = "bool"
+label_key = "settings.show_flow_section.label"
+description_key = "settings.show_flow_section.description"
+default = true
+
+[[setting]]
+key = "show_schwimmkanal_section"
+type = "bool"
+label_key = "settings.show_schwimmkanal_section.label"
+description_key = "settings.show_schwimmkanal_section.description"
+default = true
+
+[[setting]]
+key = "show_weather_section"
+type = "bool"
+label_key = "settings.show_weather_section.label"
+description_key = "settings.show_weather_section.description"
+default = true
+
+[[service]]
+id = "service"
+entry = "service.luau"
+
+[[widget]]
+id = "widget"
+entry = "widget.luau"
+
+[[panel]]
+id = "panel"
+entry = "panel.luau"
+width = 380
+height = "content"
+max_height = 640
+placement = "attached"
+position = "auto"
+open_near_click = true

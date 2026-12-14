@@ -1,0 +1,43 @@
+{
+  "settings": {
+    "city": {
+      "label": "City",
+      "description": "The measurement station to show.",
+      "options": {
+        "bern": "Bern",
+        "thun": "Thun",
+        "brienz": "Brienz",
+        "interlaken": "Interlaken",
+        "hagneck": "Hagneck",
+        "biel": "Biel",
+        "aarau": "Aarau",
+        "olten": "Olten",
+        "brugg": "Brugg",
+        "untersiggenthal": "Untersiggenthal",
+        "koblenz": "Koblenz",
+        "rekingen": "Rekingen",
+        "rheinfelden": "Rheinfelden"
+      }
+    },
+    "update_interval": {
+      "label": "Update interval (minutes)",
+      "description": "How often to refresh the data."
+    },
+    "show_temperature_section": {
+      "label": "Water temperature",
+      "description": "Show water temperature and forecast information."
+    },
+    "show_flow_section": {
+      "label": "Water flow",
+      "description": "Show water flow information."
+    },
+    "show_schwimmkanal_section": {
+      "label": "Schwimmkanal",
+      "description": "Show the swimming channel status."
+    },
+    "show_weather_section": {
+      "label": "Weather",
+      "description": "Show weather information and forecasts."
+    }
+  }
+}

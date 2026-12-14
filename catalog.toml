@@ -1,0 +1,12 @@
+[[plugin]]
+id           = "jon4hz/aareguru"
+name         = "Aare Guru"
+version      = "0.1.0"
+author       = "jon4hz"
+license      = "GPL-3.0-or-later"
+icon         = "ripple"
+description  = "Water temperature and flow of the Aare from aare.guru in your bar."
+deprecated   = false
+plugin_api   = 42
+tags         = ["bar", "panel", "indicator"]
+dependencies = ["xdg-open"]
